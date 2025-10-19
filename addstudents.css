@@ -1,0 +1,50 @@
+body {
+  font-family: "Cabin", sans-serif;
+  background: #f4f5f7;
+  color: #111827;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+h3 {
+  font-size: 26px;
+  margin-bottom: 40px;
+  text-align: center;
+  color: #1e3a8a;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 420px;
+}
+
+input[type="text"] {
+  padding: 12px 16px;
+  border: 1px solid #9ca3af;
+  border-radius: 6px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #fff;
+  color: #111827;
+}
+
+input[type="submit"] {
+  padding: 12px;
+  font-size: 16px;
+  background-color: #1e3a8a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #162c66;
+}
